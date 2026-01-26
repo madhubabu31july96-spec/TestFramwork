@@ -37,7 +37,7 @@ public class FirstTest {
 		
 		WebElement otp = wait.until(ExpectedConditions.visibilityOfElementLocated(By.id("auth-mfa-otpcode")));
 
-		//System.out.println("Please enter OTP manually...");
+		System.out.println("Please enter OTP manually...");
 
 		Thread.sleep(20000);
 		
